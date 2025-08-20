@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" fill="white" stroke="#ccc"/>
+  <g transform="translate(28,28)">
+    <rect width="200" height="200" fill="none" stroke="#999"/>
+    <text x="100" y="120" font-family="Calibri, Arial, sans-serif" font-size="28" text-anchor="middle" fill="#444">G icon placeholder</text>
+  </g>
+</svg>

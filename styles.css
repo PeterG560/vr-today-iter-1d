@@ -1,0 +1,40 @@
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: Calibri, Arial, sans-serif; background: #fff; }
+.app { max-width: 420px; margin: 0 auto; padding: 8px; }
+.grid {
+  display: grid;
+  grid-template-columns: 1.5fr 0.5fr repeat(15, 1fr);
+  grid-template-rows: repeat(11, 32px) 44px;
+  border: 1px solid #666;
+}
+.cell {
+  border: 1px solid #999;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px;
+}
+/* Column headers (Row 1), numbers only F–Q in prior notes; we keep simple here */
+.header { background: #f0f0f0; font-weight: 700; }
+.ddmmYY { background: #eaeaea; font-weight: 700; }
+.today { background: #fff9c4; } /* pale yellow */
+.menu { border-top: 2px solid #333; border-bottom: 2px solid #333; }
+.menu .btn {
+  border: 0; height: 100%;
+  display:flex; align-items:center; justify-content:center;
+  font-weight:700; font-size: 14px;
+  cursor: default;
+}
+.menu .help { background: #d7f2d7; }         /* Green (Accent 6, Lighter 60%) approx */
+.menu .enquiries { background: #ffeb99; }    /* Standard Yellow approx */
+.menu .disregard { background: #f6d489; }    /* Gold (Accent 4, Lighter 40%) approx */
+.menu .confirm { background: #a8dba8; }      /* Green (Accent 6, Lighter 25%) approx */
+.menu .logout { background: #c9d6e3; }       /* Blue-Gray (Text 2) approx */
+.logo {
+  grid-column: 1 / 2; grid-row: 6 / 8;
+  background: #fff; display:flex; align-items:center; justify-content:center;
+  padding: 4px;
+}
+.logo img { width: 80%; height: auto; }
+.alt-col:nth-child(odd) { background: #eaf6ea; } /* subtle alternating column tint */
+.alt-col:nth-child(even) { background: #e3f0e3; }
+.small { font-size: 10px; }
